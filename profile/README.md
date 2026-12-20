@@ -36,7 +36,7 @@
 
 ## Featured Projects | 代表项目
 
-- **[`NPU_for_FPGA`](https://github.com/Argus-Neural-Fabric/NPU_for_FPGA)**  
+- **[`NPU4FPGA`](https://github.com/Argus-Neural-Fabric/NPU4FPGA)**  
   Neural processing unit (NPU) architecture design and implementation targeting FPGA platforms.  
   面向 FPGA 平台的神经网络处理器（NPU）架构设计与实现。
 
